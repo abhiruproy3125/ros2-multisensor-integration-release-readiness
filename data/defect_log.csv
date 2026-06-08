@@ -1,0 +1,3 @@
+defect_id,title,severity,status,owner,linked_requirement,release_blocker,notes
+DEF-001,Initial documentation review before first tagged release,Low,Open,Project owner,NFR-003,false,Documentation polish item; does not block RC-001.
+DEF-002,Release-blocking fusion validation review open,Critical,Open,Integration Lead,FR-014,true,Demo blocker: release cannot proceed until fused-stream validation is independently reviewed.
