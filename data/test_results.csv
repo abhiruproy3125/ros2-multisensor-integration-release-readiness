@@ -1,0 +1,10 @@
+test_id,test_name,linked_requirement,result,evidence,date
+TC-001,Generated sensor data contains mandatory fields,FR-001,Pass,pytest tests/test_sensor_data_validity.py,2026-06-08
+TC-005,Release gate passes when all mandatory criteria are met,"FR-009; FR-010",Pass,pytest tests/test_release_readiness_gate.py,2026-06-08
+TC-006,Radar data validity,FR-011,Pass,pytest tests/test_radar_data_validity.py,2026-06-08
+TC-007,Camera data validity,FR-012,Pass,pytest tests/test_camera_data_validity.py,2026-06-08
+TC-008,IMU data validity,FR-013,Pass,pytest tests/test_imu_data_validity.py,2026-06-08
+TC-009,Sensor fusion matching logic,"FR-014; FR-015",Pass,pytest tests/test_sensor_fusion_logic.py,2026-06-08
+TC-010,Fusion confidence calculation,FR-016,Pass,pytest tests/test_sensor_fusion_logic.py,2026-06-08
+TC-011,Fusion anomaly detection,FR-017,Pass,pytest tests/test_fused_stream_quality.py,2026-06-08
+TC-012,Dashboard multi-sensor metrics,"FR-018; NFR-010",Pass,pytest tests/test_project_metrics.py,2026-06-08
